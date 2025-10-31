@@ -4,9 +4,7 @@
  * Requires at least: 5.8
  * Requires PHP:      7.0
  * Version:           0.1.1
- * Author:            The WordPress Contributors
- * License:           GPL-2.0-or-later
- * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+ * Author:            UFL
  * Text Domain:       slider-news
  *
  * @package           create-block
@@ -74,7 +72,7 @@ function create_block_dynamo_render_callback( $attr ) {
             $output .= '</div>';
 			$output .= '</a>';
 		}
-		$output .= '</div><div class="mobile-slide-btn"><button class="slideLeft" type="button"><span aria-label="Previous">‹</span></button><button class="slideRight" type="button"><span aria-label="Next">›</span></button></div><div class="text-center see-more-news"><a class="animated-underline-button" href="' . esc_url(get_permalink(get_option('page_for_posts'))) . ' ">See More News</a></div></section></div>';
+		$output .= '</div><div class="mobile-slide-btn"><button class="slideLeft" type="button"><span aria-label="Previous">‹</span></button><button class="slideRight" type="button"><span aria-label="Next">›</span></button></div><div class="text-center see-more-news"><a class="animated-underline-button" href="' . esc_url(get_permalink(get_option('page_for_posts'))) . ' ">See More</a></div></section></div>';
 	}
 	return $output ?? '<strong>Sorry. No posts matching your criteria!</strong>';
 }
